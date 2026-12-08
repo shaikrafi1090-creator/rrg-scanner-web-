@@ -131,7 +131,7 @@ with st.sidebar:
     replay_offset = st.slider(
         "Scrub Back in Time (Periods Ago):",
         min_value=0,
-        max_value=30,
+        max_value=52,
         value=0,
         help="0 = Latest live data. Increase to rewind the RRG chart and inspect historical rotations."
     )
@@ -149,7 +149,7 @@ with st.sidebar:
         jdk_period = st.slider("JdK Smoothing Period", 5, 52, 14)
         roc_period = st.slider("RS-Momentum Lookback", 3, 30, 10,
                                help="Bars used to calculate the change in RS-Ratio before smoothing.")
-        tail_weeks = st.slider("Tail Length (Periods)", 1, 30, 6)
+        tail_weeks = st.slider("Tail Length (Periods)", 1, 100, 6)
         spline_smooth = st.checkbox("Curved Spline Tails", value=True)
         show_labels = st.checkbox("Show Ticker Labels on Chart", value=True)
 
